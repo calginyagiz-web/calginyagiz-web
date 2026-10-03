@@ -1,7 +1,7 @@
 # Yağız Çalgın
-### Computer Engineering Undergraduate & Frontend Developer
+### Computer Engineering Undergraduate
 
-Computer Engineering student at Ankara Yıldırım Beyazıt University with a focus on modern web development, component-driven UI architecture, and modular CSS design. Primary technical stack centers on React.js and SCSS. Available for freelance contracts and remote frontend engineering engagements.
+Computer Engineering student at Ankara Yıldırım Beyazıt University. Available for freelance contracts and remote frontend engineering engagements.
 
 ---
 
