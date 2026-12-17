@@ -1,11 +1,11 @@
 # Yağız Çalgın
 ### Computer Engineering Undergraduate
 
-Computer Engineering student at Ankara Yıldırım Beyazıt University. Available for freelance contracts and remote frontend engineering engagements.
+Computer Engineering student at Ankara Yıldırım Beyazıt University.
 
 ---
 
-### Featured Engineering Projects
+### Featured Frontend Engineering Projects
 
 | Project | Description | Stack | Deployment | Repository |
 | :--- | :--- | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ Computer Engineering student at Ankara Yıldırım Beyazıt University. Availabl
 
 ### Technical Competencies
 
-* **Languages & Frameworks:** JavaScript (ES6+), React.js, HTML5, CSS3, SCSS / Sass
+* **Languages & Frameworks:** JavaScript, React.js, HTML, CSS, SCSS / Sass
 * **Architectural Principles:** Component-Driven Development, Responsive Web Design, Modular CSS (BEM / Mixins), Client-Side State Management
 * **Tooling & Infrastructure:** Git, GitHub, Visual Studio Code, Vercel
 
